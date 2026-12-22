@@ -4,9 +4,9 @@ An AI-powered mock interview platform that conducts personalized technical inter
 
 ---
 
-## 📌 Problem Statement
+# 📌 Problem Statement
 
-Most interview preparation platforms provide generic questions and limited feedback. Candidates often struggle to prepare for interviews tailored to their resume, projects, and target job roles.
+Many interview preparation platforms provide generic questions and limited feedback. Candidates often struggle to prepare for interviews tailored to their resume, projects, and target job roles.
 
 **Abhayasa.io** solves this problem by creating personalized interview experiences using Generative AI, Retrieval-Augmented Generation (RAG), and vector search.
 
